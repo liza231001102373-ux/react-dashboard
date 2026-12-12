@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  transition: 0.3s ease;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #7957f5;
+  outline-offset: 2px;
+}
